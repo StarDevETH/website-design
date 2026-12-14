@@ -693,6 +693,145 @@ h3 {
   color: rgba(0, 0, 0, 0.62);
 }
 
+.partnerSection {
+  padding-top: 28px;
+  padding-bottom: 28px;
+  background: #f8faf7;
+}
+
+.partnerCard {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 30px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.13);
+  border-left: 4px solid var(--brand);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.055);
+}
+
+.partnerIcon {
+  width: 92px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.partnerEyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #368a42;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.partnerCopy h2 {
+  margin: 0 0 7px;
+  color: #242632;
+  font-size: clamp(20px, 2.2vw, 27px);
+  line-height: 1.22;
+}
+
+.partnerCopy p {
+  max-width: 66ch;
+  margin: 0;
+  color: rgba(0, 0, 0, 0.63);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.partnerLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 11px 15px;
+  border: 1px solid rgba(0, 0, 0, 0.24);
+  color: #242632;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.partnerLink:hover {
+  border-color: var(--brand);
+  background: rgba(87, 195, 67, 0.08);
+  color: #242632;
+}
+
+.partnerLink:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+html[data-mode="dark"] .partnerSection {
+  background: #101614;
+}
+
+html[data-mode="dark"] .partnerCard {
+  background: #19201d;
+  border-color: rgba(255, 255, 255, 0.18);
+  border-left-color: var(--brand);
+}
+
+html[data-mode="dark"] .partnerEyebrow {
+  color: #8add7d;
+}
+
+html[data-mode="dark"] .partnerCopy h2,
+html[data-mode="dark"] .partnerLink {
+  color: #e8f1ea;
+}
+
+html[data-mode="dark"] .partnerCopy p {
+  color: rgba(232, 241, 234, 0.74);
+}
+
+html[data-mode="dark"] .partnerLink {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+@media (max-width: 760px) {
+  .partnerCard {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 12px 14px;
+    padding: 20px;
+  }
+
+  .partnerIcon {
+    width: 64px;
+    height: 64px;
+    border-radius: 9px;
+  }
+
+  .partnerEyebrow {
+    margin-bottom: 3px;
+    font-size: 10px;
+  }
+
+  .partnerCopy h2 {
+    margin-bottom: 5px;
+    font-size: 19px;
+  }
+
+  .partnerCopy p {
+    font-size: 13px;
+  }
+
+  .partnerLink {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
 .siteFooter {
   background: #2d2d2d;
   color: rgba(255, 255, 255, 0.78);
